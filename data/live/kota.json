@@ -1,0 +1,78 @@
+{
+  "city": "Kota",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 3,
+  "pollutants": {
+    "co": {
+      "value": 1.4622348484848486,
+      "unit": "mg/m³",
+      "naqi_subindex": 67,
+      "us_subindex": 14
+    },
+    "o3": {
+      "value": 35.57433712121212,
+      "unit": "µg/m³",
+      "naqi_subindex": 35,
+      "us_subindex": 17
+    },
+    "pm10": {
+      "value": 204.30189393939392,
+      "unit": "µg/m³",
+      "naqi_subindex": 169,
+      "us_subindex": 125
+    },
+    "no2": {
+      "value": 68.94851617327231,
+      "unit": "µg/m³",
+      "naqi_subindex": 85,
+      "us_subindex": 34
+    },
+    "pm25": {
+      "value": 105.75198412698413,
+      "unit": "µg/m³",
+      "naqi_subindex": 249,
+      "us_subindex": 186
+    },
+    "so2": {
+      "value": 40.66642743532314,
+      "unit": "µg/m³",
+      "naqi_subindex": 50,
+      "us_subindex": 21
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 249,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 186,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 21.1,
+    "rh_pct": 65,
+    "precip_mm": 0.0,
+    "wind_ms": 0.16,
+    "wind_dir_deg": 198
+  }
+}

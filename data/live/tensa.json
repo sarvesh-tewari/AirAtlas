@@ -1,0 +1,77 @@
+{
+  "city": "Tensa",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.7535714285714287,
+      "unit": "mg/m³",
+      "naqi_subindex": 35,
+      "us_subindex": 7
+    },
+    "no2": {
+      "value": 14.877530886649138,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 7
+    },
+    "o3": {
+      "value": 24.631607142857142,
+      "unit": "µg/m³",
+      "naqi_subindex": 24,
+      "us_subindex": 11
+    },
+    "pm10": {
+      "value": 120.53642857142857,
+      "unit": "µg/m³",
+      "naqi_subindex": 114,
+      "us_subindex": 83
+    },
+    "pm25": {
+      "value": 41.416785714285716,
+      "unit": "µg/m³",
+      "naqi_subindex": 68,
+      "us_subindex": 116
+    },
+    "so2": {
+      "value": 53.60263531989483,
+      "unit": "µg/m³",
+      "naqi_subindex": 66,
+      "us_subindex": 29
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 114,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 116,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.2,
+    "rh_pct": 60,
+    "precip_mm": 0.0,
+    "wind_ms": 0.35,
+    "wind_dir_deg": 262
+  }
+}

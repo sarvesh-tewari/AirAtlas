@@ -1,0 +1,72 @@
+{
+  "city": "Hapur",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.0839285714285714,
+      "unit": "mg/m³",
+      "naqi_subindex": 50,
+      "us_subindex": 10
+    },
+    "o3": {
+      "value": 12.463492063492064,
+      "unit": "µg/m³",
+      "naqi_subindex": 12,
+      "us_subindex": 6
+    },
+    "pm10": {
+      "value": 184.26190476190476,
+      "unit": "µg/m³",
+      "naqi_subindex": 156,
+      "us_subindex": 115
+    },
+    "pm25": {
+      "value": 85.93650793650794,
+      "unit": "µg/m³",
+      "naqi_subindex": 183,
+      "us_subindex": 172
+    },
+    "so2": {
+      "value": 29.098695264063366,
+      "unit": "µg/m³",
+      "naqi_subindex": 36,
+      "us_subindex": 16
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 183,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 172,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.3,
+    "rh_pct": 86,
+    "precip_mm": 0.0,
+    "wind_ms": 1.95,
+    "wind_dir_deg": 50
+  }
+}

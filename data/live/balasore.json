@@ -1,0 +1,77 @@
+{
+  "city": "Balasore",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.5034126984126983,
+      "unit": "mg/m³",
+      "naqi_subindex": 73,
+      "us_subindex": 15
+    },
+    "no2": {
+      "value": 29.601471171324697,
+      "unit": "µg/m³",
+      "naqi_subindex": 36,
+      "us_subindex": 14
+    },
+    "o3": {
+      "value": 24.133333333333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 24,
+      "us_subindex": 11
+    },
+    "pm10": {
+      "value": 172.46031746031744,
+      "unit": "µg/m³",
+      "naqi_subindex": 148,
+      "us_subindex": 109
+    },
+    "pm25": {
+      "value": 108.11111111111111,
+      "unit": "µg/m³",
+      "naqi_subindex": 259,
+      "us_subindex": 188
+    },
+    "so2": {
+      "value": 24.837610640438864,
+      "unit": "µg/m³",
+      "naqi_subindex": 30,
+      "us_subindex": 13
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 259,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 188,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 18.7,
+    "rh_pct": 82,
+    "precip_mm": 0.0,
+    "wind_ms": 0.5,
+    "wind_dir_deg": 276
+  }
+}

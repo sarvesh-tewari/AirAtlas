@@ -1,0 +1,59 @@
+{
+  "city": "Alwar",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "o3": {
+      "value": 34.03956349206349,
+      "unit": "µg/m³",
+      "naqi_subindex": 34,
+      "us_subindex": 16
+    },
+    "pm25": {
+      "value": 93.22698412698412,
+      "unit": "µg/m³",
+      "naqi_subindex": 208,
+      "us_subindex": 177
+    },
+    "so2": {
+      "value": 45.87528624987828,
+      "unit": "µg/m³",
+      "naqi_subindex": 56,
+      "us_subindex": 24
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 208,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 177,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.9,
+    "rh_pct": 92,
+    "precip_mm": 0.0,
+    "wind_ms": 0.34,
+    "wind_dir_deg": 243
+  }
+}

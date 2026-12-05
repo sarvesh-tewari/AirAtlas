@@ -1,0 +1,72 @@
+{
+  "city": "Madikeri",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 3.403269849737708,
+      "unit": "µg/m³",
+      "naqi_subindex": 4,
+      "us_subindex": 1
+    },
+    "o3": {
+      "value": 2.6590942028985505,
+      "unit": "µg/m³",
+      "naqi_subindex": 2,
+      "us_subindex": 1
+    },
+    "pm10": {
+      "value": 23.51449275362319,
+      "unit": "µg/m³",
+      "naqi_subindex": 23,
+      "us_subindex": 21
+    },
+    "pm25": {
+      "value": 7.833333333333334,
+      "unit": "µg/m³",
+      "naqi_subindex": 12,
+      "us_subindex": 43
+    },
+    "so2": {
+      "value": 15.191014878041553,
+      "unit": "µg/m³",
+      "naqi_subindex": 19,
+      "us_subindex": 7
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 23,
+      "category": "Good",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 43,
+      "category": "Good",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Fair",
+      "category": "Fair",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.9,
+    "rh_pct": 73,
+    "precip_mm": 0.0,
+    "wind_ms": 1.92,
+    "wind_dir_deg": 99
+  }
+}

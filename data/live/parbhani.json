@@ -1,0 +1,79 @@
+{
+  "city": "Parbhani",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.21706140350877193,
+      "unit": "mg/m³",
+      "naqi_subindex": 10,
+      "us_subindex": 1
+    },
+    "no2": {
+      "value": 27.762412051088866,
+      "unit": "µg/m³",
+      "naqi_subindex": 34,
+      "us_subindex": 13
+    },
+    "o3": {
+      "value": 31.329429824561405,
+      "unit": "µg/m³",
+      "naqi_subindex": 31,
+      "us_subindex": 14
+    },
+    "pm10": {
+      "value": 101.78021929824563,
+      "unit": "µg/m³",
+      "naqi_subindex": 101,
+      "us_subindex": 74
+    },
+    "pm25": {
+      "value": 42.856184210526315,
+      "unit": "µg/m³",
+      "naqi_subindex": 70,
+      "us_subindex": 119
+    },
+    "so2": {
+      "value": 26.43926337674452,
+      "unit": "µg/m³",
+      "naqi_subindex": 33,
+      "us_subindex": 14
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 101,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 119,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.5,
+    "rh_pct": 58,
+    "precip_mm": 0.0,
+    "wind_ms": 2.55,
+    "wind_dir_deg": 140
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "city": "Mandikhera",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 64.55438761162236,
+      "unit": "µg/m³",
+      "naqi_subindex": 80,
+      "us_subindex": 32
+    },
+    "pm10": {
+      "value": 109.18291666666667,
+      "unit": "µg/m³",
+      "naqi_subindex": 106,
+      "us_subindex": 78
+    },
+    "so2": {
+      "value": 54.71343395023858,
+      "unit": "µg/m³",
+      "naqi_subindex": 67,
+      "us_subindex": 29
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 106,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 78,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.7,
+    "rh_pct": 91,
+    "precip_mm": 0.0,
+    "wind_ms": 0.86,
+    "wind_dir_deg": 187
+  }
+}

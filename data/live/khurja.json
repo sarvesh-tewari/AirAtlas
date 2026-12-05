@@ -1,0 +1,52 @@
+{
+  "city": "Khurja",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "pm10": {
+      "value": 198.94435606060605,
+      "unit": "µg/m³",
+      "naqi_subindex": 165,
+      "us_subindex": 122
+    },
+    "pm25": {
+      "value": 128.89765151515152,
+      "unit": "µg/m³",
+      "naqi_subindex": 306,
+      "us_subindex": 204
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": null,
+      "category": null,
+      "dominant": [],
+      "valid": false
+    },
+    "us": {
+      "index": 204,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.0,
+    "rh_pct": 84,
+    "precip_mm": 0.0,
+    "wind_ms": 1.55,
+    "wind_dir_deg": 92
+  }
+}

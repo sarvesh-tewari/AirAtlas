@@ -1,0 +1,78 @@
+{
+  "city": "Gangtok",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.13891304347826086,
+      "unit": "mg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    },
+    "no2": {
+      "value": 11.889151420378766,
+      "unit": "µg/m³",
+      "naqi_subindex": 14,
+      "us_subindex": 6
+    },
+    "o3": {
+      "value": 2.011304347826087,
+      "unit": "µg/m³",
+      "naqi_subindex": 2,
+      "us_subindex": 1
+    },
+    "pm10": {
+      "value": 32.367125,
+      "unit": "µg/m³",
+      "naqi_subindex": 32,
+      "us_subindex": 30
+    },
+    "pm25": {
+      "value": 19.565875,
+      "unit": "µg/m³",
+      "naqi_subindex": 32,
+      "us_subindex": 70
+    },
+    "so2": {
+      "value": 2.0489499599893306,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": 0
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 32,
+      "category": "Good",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 70,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 6.7,
+    "rh_pct": 92,
+    "precip_mm": 0.0,
+    "wind_ms": 0.21,
+    "wind_dir_deg": 225
+  }
+}

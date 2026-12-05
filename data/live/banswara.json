@@ -1,0 +1,77 @@
+{
+  "city": "Banswara",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.3973015873015873,
+      "unit": "mg/m³",
+      "naqi_subindex": 15,
+      "us_subindex": 3
+    },
+    "no2": {
+      "value": 43.4621829925017,
+      "unit": "µg/m³",
+      "naqi_subindex": 54,
+      "us_subindex": 22
+    },
+    "o3": {
+      "value": 57.802499999999995,
+      "unit": "µg/m³",
+      "naqi_subindex": 57,
+      "us_subindex": 27
+    },
+    "pm10": {
+      "value": 173.62777777777777,
+      "unit": "µg/m³",
+      "naqi_subindex": 149,
+      "us_subindex": 110
+    },
+    "pm25": {
+      "value": 97.3,
+      "unit": "µg/m³",
+      "naqi_subindex": 221,
+      "us_subindex": 180
+    },
+    "so2": {
+      "value": 6.2515663940013635,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 221,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 180,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 21.4,
+    "rh_pct": 52,
+    "precip_mm": 0.0,
+    "wind_ms": 1.1,
+    "wind_dir_deg": 227
+  }
+}

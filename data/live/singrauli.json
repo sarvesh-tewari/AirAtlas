@@ -1,0 +1,59 @@
+{
+  "city": "Singrauli",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 2.3941304347826087,
+      "unit": "mg/m³",
+      "naqi_subindex": 104,
+      "us_subindex": 23
+    },
+    "pm10": {
+      "value": 275.81159420289856,
+      "unit": "µg/m³",
+      "naqi_subindex": 225,
+      "us_subindex": 161
+    },
+    "pm25": {
+      "value": 80.32608695652173,
+      "unit": "µg/m³",
+      "naqi_subindex": 166,
+      "us_subindex": 168
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 225,
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 168,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 25.9,
+    "rh_pct": 46,
+    "precip_mm": 0.0,
+    "wind_ms": 1.64,
+    "wind_dir_deg": 322
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "city": "Araria",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "o3": {
+      "value": 14.061764705882354,
+      "unit": "µg/m³",
+      "naqi_subindex": 14,
+      "us_subindex": 6
+    },
+    "pm10": {
+      "value": 299.1111111111111,
+      "unit": "µg/m³",
+      "naqi_subindex": 249,
+      "us_subindex": 173
+    },
+    "pm25": {
+      "value": 138.97222222222223,
+      "unit": "µg/m³",
+      "naqi_subindex": 314,
+      "us_subindex": 214
+    },
+    "so2": {
+      "value": 45.82485613659234,
+      "unit": "µg/m³",
+      "naqi_subindex": 56,
+      "us_subindex": 24
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 314,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 214,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.3,
+    "rh_pct": 78,
+    "precip_mm": 0.0,
+    "wind_ms": 1.91,
+    "wind_dir_deg": 265
+  }
+}

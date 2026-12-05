@@ -1,0 +1,59 @@
+{
+  "city": "Bhagalpur",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 2,
+  "pollutants": {
+    "o3": {
+      "value": 17.394791666666666,
+      "unit": "µg/m³",
+      "naqi_subindex": 17,
+      "us_subindex": 7
+    },
+    "so2": {
+      "value": 83.47535483818612,
+      "unit": "µg/m³",
+      "naqi_subindex": 102,
+      "us_subindex": 44
+    },
+    "pm10": {
+      "value": 134.51754385964912,
+      "unit": "µg/m³",
+      "naqi_subindex": 123,
+      "us_subindex": 90
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 123,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 90,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.2,
+    "rh_pct": 88,
+    "precip_mm": 0.0,
+    "wind_ms": 2.05,
+    "wind_dir_deg": 269
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "city": "New Delhi",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 7,
+  "pollutants": {
+    "co": {
+      "value": 1.933913043478261,
+      "unit": "mg/m³",
+      "naqi_subindex": 95,
+      "us_subindex": 18
+    },
+    "no2": {
+      "value": 70.39157829569366,
+      "unit": "µg/m³",
+      "naqi_subindex": 87,
+      "us_subindex": 35
+    },
+    "o3": {
+      "value": 10.402063492063492,
+      "unit": "µg/m³",
+      "naqi_subindex": 10,
+      "us_subindex": 5
+    },
+    "pm25": {
+      "value": 132.53804347826087,
+      "unit": "µg/m³",
+      "naqi_subindex": 309,
+      "us_subindex": 208
+    },
+    "so2": {
+      "value": 59.85023466554044,
+      "unit": "µg/m³",
+      "naqi_subindex": 74,
+      "us_subindex": 31
+    },
+    "pm10": {
+      "value": 262.7040579710145,
+      "unit": "µg/m³",
+      "naqi_subindex": 212,
+      "us_subindex": 154
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 309,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 208,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25",
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.2,
+    "rh_pct": 82,
+    "precip_mm": 0.0,
+    "wind_ms": 1.08,
+    "wind_dir_deg": 112
+  }
+}

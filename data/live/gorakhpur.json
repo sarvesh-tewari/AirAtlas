@@ -1,0 +1,65 @@
+{
+  "city": "Gorakhpur",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.12228260869565218,
+      "unit": "mg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    },
+    "no2": {
+      "value": 17.089773159509203,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 8
+    },
+    "pm25": {
+      "value": 61.10130434782609,
+      "unit": "µg/m³",
+      "naqi_subindex": 101,
+      "us_subindex": 155
+    },
+    "so2": {
+      "value": 107.8954149906642,
+      "unit": "µg/m³",
+      "naqi_subindex": 110,
+      "us_subindex": 57
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 110,
+      "category": "Moderate",
+      "dominant": [
+        "so2"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 155,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.3,
+    "rh_pct": 88,
+    "precip_mm": 0.0,
+    "wind_ms": 1.5,
+    "wind_dir_deg": 296
+  }
+}

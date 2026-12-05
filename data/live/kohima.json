@@ -1,0 +1,59 @@
+{
+  "city": "Kohima",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.15018115942028984,
+      "unit": "mg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    },
+    "pm10": {
+      "value": 22.93503623188406,
+      "unit": "µg/m³",
+      "naqi_subindex": 22,
+      "us_subindex": 20
+    },
+    "so2": {
+      "value": 142.10477162502596,
+      "unit": "µg/m³",
+      "naqi_subindex": 121,
+      "us_subindex": 74
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 121,
+      "category": "Moderate",
+      "dominant": [
+        "so2"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 74,
+      "category": "Moderate",
+      "dominant": [
+        "so2"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "so2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 8.3,
+    "rh_pct": 72,
+    "precip_mm": 0.0,
+    "wind_ms": 1.12,
+    "wind_dir_deg": 207
+  }
+}

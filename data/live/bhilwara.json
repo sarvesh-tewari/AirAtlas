@@ -1,0 +1,78 @@
+{
+  "city": "Bhilwara",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.575238095238095,
+      "unit": "mg/m³",
+      "naqi_subindex": 73,
+      "us_subindex": 15
+    },
+    "no2": {
+      "value": 81.42840592235531,
+      "unit": "µg/m³",
+      "naqi_subindex": 101,
+      "us_subindex": 41
+    },
+    "o3": {
+      "value": 39.84126984126984,
+      "unit": "µg/m³",
+      "naqi_subindex": 39,
+      "us_subindex": 19
+    },
+    "pm10": {
+      "value": 197.76190476190476,
+      "unit": "µg/m³",
+      "naqi_subindex": 165,
+      "us_subindex": 122
+    },
+    "pm25": {
+      "value": 112.48015873015873,
+      "unit": "µg/m³",
+      "naqi_subindex": 273,
+      "us_subindex": 191
+    },
+    "so2": {
+      "value": 64.44048258350375,
+      "unit": "µg/m³",
+      "naqi_subindex": 80,
+      "us_subindex": 34
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 273,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 191,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 18.2,
+    "rh_pct": 54,
+    "precip_mm": 0.0,
+    "wind_ms": 2.16,
+    "wind_dir_deg": 318
+  }
+}

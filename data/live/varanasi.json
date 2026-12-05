@@ -1,0 +1,78 @@
+{
+  "city": "Varanasi",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 3,
+  "pollutants": {
+    "no2": {
+      "value": 45.63613068818351,
+      "unit": "µg/m³",
+      "naqi_subindex": 56,
+      "us_subindex": 23
+    },
+    "co": {
+      "value": 0.596340579710145,
+      "unit": "mg/m³",
+      "naqi_subindex": 25,
+      "us_subindex": 6
+    },
+    "pm25": {
+      "value": 53.29869565217391,
+      "unit": "µg/m³",
+      "naqi_subindex": 88,
+      "us_subindex": 145
+    },
+    "so2": {
+      "value": 63.008534096499815,
+      "unit": "µg/m³",
+      "naqi_subindex": 79,
+      "us_subindex": 34
+    },
+    "o3": {
+      "value": 7.716376811594203,
+      "unit": "µg/m³",
+      "naqi_subindex": 7,
+      "us_subindex": 3
+    },
+    "pm10": {
+      "value": 157.141875,
+      "unit": "µg/m³",
+      "naqi_subindex": 138,
+      "us_subindex": 102
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 138,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 145,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25",
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.6,
+    "rh_pct": 84,
+    "precip_mm": 0.0,
+    "wind_ms": 0.53,
+    "wind_dir_deg": 229
+  }
+}

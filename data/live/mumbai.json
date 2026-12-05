@@ -1,0 +1,77 @@
+{
+  "city": "Mumbai",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 22,
+  "pollutants": {
+    "no2": {
+      "value": 64.6430382916926,
+      "unit": "µg/m³",
+      "naqi_subindex": 80,
+      "us_subindex": 32
+    },
+    "pm10": {
+      "value": 98.74994565217392,
+      "unit": "µg/m³",
+      "naqi_subindex": 98,
+      "us_subindex": 72
+    },
+    "pm25": {
+      "value": 47.30164855072464,
+      "unit": "µg/m³",
+      "naqi_subindex": 78,
+      "us_subindex": 130
+    },
+    "o3": {
+      "value": 18.774347826086956,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 8
+    },
+    "so2": {
+      "value": 15.813760094543731,
+      "unit": "µg/m³",
+      "naqi_subindex": 19,
+      "us_subindex": 9
+    },
+    "co": {
+      "value": 0.7306702898550724,
+      "unit": "mg/m³",
+      "naqi_subindex": 35,
+      "us_subindex": 7
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 98,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 130,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 25.9,
+    "rh_pct": 64,
+    "precip_mm": 0.0,
+    "wind_ms": 0.95,
+    "wind_dir_deg": 3
+  }
+}

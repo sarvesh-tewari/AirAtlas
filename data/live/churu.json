@@ -1,0 +1,78 @@
+{
+  "city": "Churu",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.1360144927536233,
+      "unit": "mg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 10
+    },
+    "no2": {
+      "value": 55.21246300494947,
+      "unit": "µg/m³",
+      "naqi_subindex": 69,
+      "us_subindex": 27
+    },
+    "o3": {
+      "value": 81.25253623188406,
+      "unit": "µg/m³",
+      "naqi_subindex": 81,
+      "us_subindex": 38
+    },
+    "pm10": {
+      "value": 223.9673913043478,
+      "unit": "µg/m³",
+      "naqi_subindex": 182,
+      "us_subindex": 135
+    },
+    "pm25": {
+      "value": 100.52536231884059,
+      "unit": "µg/m³",
+      "naqi_subindex": 232,
+      "us_subindex": 183
+    },
+    "so2": {
+      "value": 15.036266085771022,
+      "unit": "µg/m³",
+      "naqi_subindex": 19,
+      "us_subindex": 7
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 232,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 183,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.4,
+    "rh_pct": 73,
+    "precip_mm": 0.0,
+    "wind_ms": 1.66,
+    "wind_dir_deg": 316
+  }
+}

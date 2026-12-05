@@ -1,0 +1,77 @@
+{
+  "city": "Sri Ganganagar",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.9704761904761905,
+      "unit": "mg/m³",
+      "naqi_subindex": 95,
+      "us_subindex": 19
+    },
+    "no2": {
+      "value": 77.00759186309331,
+      "unit": "µg/m³",
+      "naqi_subindex": 96,
+      "us_subindex": 38
+    },
+    "o3": {
+      "value": 55.27142857142857,
+      "unit": "µg/m³",
+      "naqi_subindex": 55,
+      "us_subindex": 26
+    },
+    "pm10": {
+      "value": 198.3253968253968,
+      "unit": "µg/m³",
+      "naqi_subindex": 165,
+      "us_subindex": 122
+    },
+    "pm25": {
+      "value": 33.58730158730159,
+      "unit": "µg/m³",
+      "naqi_subindex": 54,
+      "us_subindex": 96
+    },
+    "so2": {
+      "value": 8.271578375044633,
+      "unit": "µg/m³",
+      "naqi_subindex": 10,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 165,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 122,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.8,
+    "rh_pct": 90,
+    "precip_mm": 0.0,
+    "wind_ms": 2.73,
+    "wind_dir_deg": 28
+  }
+}

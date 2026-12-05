@@ -1,0 +1,57 @@
+{
+  "city": "Baddi",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.6153333333333333,
+      "unit": "mg/m³",
+      "naqi_subindex": 30,
+      "us_subindex": 6
+    },
+    "no2": {
+      "value": 3.8869298833598425,
+      "unit": "µg/m³",
+      "naqi_subindex": 4,
+      "us_subindex": 2
+    },
+    "so2": {
+      "value": 102.28786668614276,
+      "unit": "µg/m³",
+      "naqi_subindex": 108,
+      "us_subindex": 55
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": null,
+      "category": null,
+      "dominant": [],
+      "valid": false
+    },
+    "us": {
+      "index": 55,
+      "category": "Moderate",
+      "dominant": [
+        "so2"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "so2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 12.5,
+    "rh_pct": 87,
+    "precip_mm": 0.0,
+    "wind_ms": 2.45,
+    "wind_dir_deg": 73
+  }
+}

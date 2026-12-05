@@ -1,0 +1,79 @@
+{
+  "city": "Bharatpur",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 2.59,
+      "unit": "mg/m³",
+      "naqi_subindex": 106,
+      "us_subindex": 25
+    },
+    "no2": {
+      "value": 72.04148394304325,
+      "unit": "µg/m³",
+      "naqi_subindex": 90,
+      "us_subindex": 36
+    },
+    "o3": {
+      "value": 34.75833333333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 34,
+      "us_subindex": 16
+    },
+    "pm10": {
+      "value": 159.92063492063494,
+      "unit": "µg/m³",
+      "naqi_subindex": 140,
+      "us_subindex": 103
+    },
+    "pm25": {
+      "value": 79.0952380952381,
+      "unit": "µg/m³",
+      "naqi_subindex": 162,
+      "us_subindex": 167
+    },
+    "so2": {
+      "value": 38.79895354951797,
+      "unit": "µg/m³",
+      "naqi_subindex": 48,
+      "us_subindex": 20
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 162,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 167,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.9,
+    "rh_pct": 87,
+    "precip_mm": 0.0,
+    "wind_ms": 1.63,
+    "wind_dir_deg": 133
+  }
+}

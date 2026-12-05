@@ -1,0 +1,59 @@
+{
+  "city": "Muzaffarnagar",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 3.536521739130435,
+      "unit": "mg/m³",
+      "naqi_subindex": 119,
+      "us_subindex": 34
+    },
+    "pm10": {
+      "value": 156.2536231884058,
+      "unit": "µg/m³",
+      "naqi_subindex": 138,
+      "us_subindex": 101
+    },
+    "so2": {
+      "value": 27.814736072380246,
+      "unit": "µg/m³",
+      "naqi_subindex": 34,
+      "us_subindex": 14
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 138,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 101,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 21.8,
+    "rh_pct": 57,
+    "precip_mm": 0.0,
+    "wind_ms": 0.81,
+    "wind_dir_deg": 330
+  }
+}

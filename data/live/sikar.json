@@ -1,0 +1,78 @@
+{
+  "city": "Sikar",
+  "updated_utc": "2026-12-04T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.9996825396825396,
+      "unit": "mg/m³",
+      "naqi_subindex": 45,
+      "us_subindex": 9
+    },
+    "no2": {
+      "value": 67.13186116791638,
+      "unit": "µg/m³",
+      "naqi_subindex": 84,
+      "us_subindex": 33
+    },
+    "o3": {
+      "value": 77.0111111111111,
+      "unit": "µg/m³",
+      "naqi_subindex": 77,
+      "us_subindex": 36
+    },
+    "pm10": {
+      "value": 231.54761904761904,
+      "unit": "µg/m³",
+      "naqi_subindex": 187,
+      "us_subindex": 139
+    },
+    "pm25": {
+      "value": 115.94444444444446,
+      "unit": "µg/m³",
+      "naqi_subindex": 283,
+      "us_subindex": 193
+    },
+    "so2": {
+      "value": 17.387471224072453,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 9
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 283,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 193,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.9,
+    "rh_pct": 57,
+    "precip_mm": 0.0,
+    "wind_ms": 1.19,
+    "wind_dir_deg": 208
+  }
+}
