@@ -1,0 +1,71 @@
+{
+  "city": "Panchkula",
+  "updated_utc": "2026-12-10T13:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.8005208333333332,
+      "unit": "mg/m³",
+      "naqi_subindex": 40,
+      "us_subindex": 7
+    },
+    "no2": {
+      "value": 23.794375000000002,
+      "unit": "µg/m³",
+      "naqi_subindex": 29,
+      "us_subindex": 11
+    },
+    "o3": {
+      "value": 44.1209375,
+      "unit": "µg/m³",
+      "naqi_subindex": 44,
+      "us_subindex": 20
+    },
+    "pm25": {
+      "value": 45.9565625,
+      "unit": "µg/m³",
+      "naqi_subindex": 75,
+      "us_subindex": 127
+    },
+    "so2": {
+      "value": 9.910416666666666,
+      "unit": "µg/m³",
+      "naqi_subindex": 11,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 75,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 127,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.4,
+    "rh_pct": 94,
+    "precip_mm": 1.1,
+    "wind_ms": 1.46,
+    "wind_dir_deg": 276
+  }
+}

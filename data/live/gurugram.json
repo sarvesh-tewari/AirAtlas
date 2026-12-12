@@ -1,0 +1,78 @@
+{
+  "city": "Gurugram",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 4,
+  "pollutants": {
+    "co": {
+      "value": 1.0519202898550726,
+      "unit": "mg/m³",
+      "naqi_subindex": 50,
+      "us_subindex": 10
+    },
+    "no2": {
+      "value": 25.558532608695653,
+      "unit": "µg/m³",
+      "naqi_subindex": 31,
+      "us_subindex": 12
+    },
+    "o3": {
+      "value": 18.730797101449276,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 8
+    },
+    "pm10": {
+      "value": 224.19976449275364,
+      "unit": "µg/m³",
+      "naqi_subindex": 183,
+      "us_subindex": 135
+    },
+    "pm25": {
+      "value": 116.54958333333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 286,
+      "us_subindex": 194
+    },
+    "so2": {
+      "value": 7.642065217391304,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 286,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 194,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 19.9,
+    "rh_pct": 72,
+    "precip_mm": 0.0,
+    "wind_ms": 2.87,
+    "wind_dir_deg": 337
+  }
+}

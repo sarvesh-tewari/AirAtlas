@@ -1,0 +1,78 @@
+{
+  "city": "Byrnihat",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 2,
+  "pollutants": {
+    "co": {
+      "value": 0.5723007246376812,
+      "unit": "mg/m³",
+      "naqi_subindex": 25,
+      "us_subindex": 5
+    },
+    "no2": {
+      "value": 5.928260869565217,
+      "unit": "µg/m³",
+      "naqi_subindex": 6,
+      "us_subindex": 3
+    },
+    "o3": {
+      "value": 15.122826086956522,
+      "unit": "µg/m³",
+      "naqi_subindex": 15,
+      "us_subindex": 6
+    },
+    "pm10": {
+      "value": 158.67320652173913,
+      "unit": "µg/m³",
+      "naqi_subindex": 139,
+      "us_subindex": 102
+    },
+    "pm25": {
+      "value": 70.1854347826087,
+      "unit": "µg/m³",
+      "naqi_subindex": 132,
+      "us_subindex": 161
+    },
+    "so2": {
+      "value": 15.644166666666667,
+      "unit": "µg/m³",
+      "naqi_subindex": 19,
+      "us_subindex": 7
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 139,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 161,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.7,
+    "rh_pct": 54,
+    "precip_mm": 0.03,
+    "wind_ms": 1.36,
+    "wind_dir_deg": 8
+  }
+}

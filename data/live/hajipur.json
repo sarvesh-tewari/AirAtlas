@@ -1,0 +1,77 @@
+{
+  "city": "Hajipur",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.1394565217391304,
+      "unit": "mg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 10
+    },
+    "no2": {
+      "value": 34.226195652173914,
+      "unit": "µg/m³",
+      "naqi_subindex": 43,
+      "us_subindex": 17
+    },
+    "o3": {
+      "value": 24.200760869565215,
+      "unit": "µg/m³",
+      "naqi_subindex": 24,
+      "us_subindex": 11
+    },
+    "pm10": {
+      "value": 119.74782608695651,
+      "unit": "µg/m³",
+      "naqi_subindex": 113,
+      "us_subindex": 83
+    },
+    "pm25": {
+      "value": 103.55760869565216,
+      "unit": "µg/m³",
+      "naqi_subindex": 242,
+      "us_subindex": 185
+    },
+    "so2": {
+      "value": 9.97,
+      "unit": "µg/m³",
+      "naqi_subindex": 11,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 242,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 185,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 20.3,
+    "rh_pct": 89,
+    "precip_mm": 0.52,
+    "wind_ms": 2.41,
+    "wind_dir_deg": 95
+  }
+}

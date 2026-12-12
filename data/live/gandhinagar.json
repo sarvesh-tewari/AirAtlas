@@ -1,0 +1,77 @@
+{
+  "city": "Gandhinagar",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 3,
+  "pollutants": {
+    "co": {
+      "value": 0.683695652173913,
+      "unit": "mg/m³",
+      "naqi_subindex": 30,
+      "us_subindex": 6
+    },
+    "no2": {
+      "value": 23.94766304347826,
+      "unit": "µg/m³",
+      "naqi_subindex": 29,
+      "us_subindex": 11
+    },
+    "o3": {
+      "value": 8.746032608695652,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 4
+    },
+    "pm10": {
+      "value": 148.43929347826088,
+      "unit": "µg/m³",
+      "naqi_subindex": 132,
+      "us_subindex": 97
+    },
+    "pm25": {
+      "value": 48.41163043478261,
+      "unit": "µg/m³",
+      "naqi_subindex": 80,
+      "us_subindex": 133
+    },
+    "so2": {
+      "value": 4.617445652173913,
+      "unit": "µg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 132,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 133,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 27.8,
+    "rh_pct": 43,
+    "precip_mm": 0.0,
+    "wind_ms": 3.47,
+    "wind_dir_deg": 295
+  }
+}

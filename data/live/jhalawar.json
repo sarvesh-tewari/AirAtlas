@@ -1,0 +1,78 @@
+{
+  "city": "Jhalawar",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.1583695652173913,
+      "unit": "mg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 11
+    },
+    "no2": {
+      "value": 54.32210144927536,
+      "unit": "µg/m³",
+      "naqi_subindex": 67,
+      "us_subindex": 26
+    },
+    "o3": {
+      "value": 48.49202898550725,
+      "unit": "µg/m³",
+      "naqi_subindex": 48,
+      "us_subindex": 22
+    },
+    "pm10": {
+      "value": 173.47826086956522,
+      "unit": "µg/m³",
+      "naqi_subindex": 149,
+      "us_subindex": 110
+    },
+    "pm25": {
+      "value": 86.53260869565217,
+      "unit": "µg/m³",
+      "naqi_subindex": 186,
+      "us_subindex": 173
+    },
+    "so2": {
+      "value": 6.159057971014493,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 186,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 173,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 26.5,
+    "rh_pct": 50,
+    "precip_mm": 0.0,
+    "wind_ms": 1.93,
+    "wind_dir_deg": 307
+  }
+}

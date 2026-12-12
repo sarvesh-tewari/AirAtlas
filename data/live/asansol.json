@@ -1,0 +1,77 @@
+{
+  "city": "Asansol",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 4,
+  "pollutants": {
+    "co": {
+      "value": 1.5740217391304347,
+      "unit": "mg/m³",
+      "naqi_subindex": 73,
+      "us_subindex": 15
+    },
+    "no2": {
+      "value": 42.50929347826087,
+      "unit": "µg/m³",
+      "naqi_subindex": 52,
+      "us_subindex": 21
+    },
+    "o3": {
+      "value": 18.092554347826084,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 8
+    },
+    "pm10": {
+      "value": 156.08271739130436,
+      "unit": "µg/m³",
+      "naqi_subindex": 138,
+      "us_subindex": 101
+    },
+    "pm25": {
+      "value": 96.42972826086957,
+      "unit": "µg/m³",
+      "naqi_subindex": 218,
+      "us_subindex": 180
+    },
+    "so2": {
+      "value": 11.17608695652174,
+      "unit": "µg/m³",
+      "naqi_subindex": 14,
+      "us_subindex": 6
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 218,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 180,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 26.6,
+    "rh_pct": 58,
+    "precip_mm": 0.0,
+    "wind_ms": 0.92,
+    "wind_dir_deg": 151
+  }
+}

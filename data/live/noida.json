@@ -1,0 +1,78 @@
+{
+  "city": "Noida",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 4,
+  "pollutants": {
+    "co": {
+      "value": 1.5647826086956522,
+      "unit": "mg/m³",
+      "naqi_subindex": 73,
+      "us_subindex": 15
+    },
+    "no2": {
+      "value": 76.32373188405798,
+      "unit": "µg/m³",
+      "naqi_subindex": 95,
+      "us_subindex": 38
+    },
+    "o3": {
+      "value": 26.526322463768114,
+      "unit": "µg/m³",
+      "naqi_subindex": 26,
+      "us_subindex": 12
+    },
+    "pm10": {
+      "value": 203.38405797101447,
+      "unit": "µg/m³",
+      "naqi_subindex": 169,
+      "us_subindex": 125
+    },
+    "pm25": {
+      "value": 132.20652173913044,
+      "unit": "µg/m³",
+      "naqi_subindex": 309,
+      "us_subindex": 208
+    },
+    "so2": {
+      "value": 6.91195652173913,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 309,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 208,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 19.7,
+    "rh_pct": 72,
+    "precip_mm": 0.0,
+    "wind_ms": 1.99,
+    "wind_dir_deg": 335
+  }
+}

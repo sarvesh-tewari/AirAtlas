@@ -1,0 +1,77 @@
+{
+  "city": "Bhiwani",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.11590579710144928,
+      "unit": "mg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    },
+    "no2": {
+      "value": 5.560072463768115,
+      "unit": "µg/m³",
+      "naqi_subindex": 6,
+      "us_subindex": 2
+    },
+    "o3": {
+      "value": 13.051521739130434,
+      "unit": "µg/m³",
+      "naqi_subindex": 13,
+      "us_subindex": 6
+    },
+    "pm10": {
+      "value": 172.72355072463768,
+      "unit": "µg/m³",
+      "naqi_subindex": 148,
+      "us_subindex": 109
+    },
+    "pm25": {
+      "value": 120.91014492753624,
+      "unit": "µg/m³",
+      "naqi_subindex": 300,
+      "us_subindex": 197
+    },
+    "so2": {
+      "value": 2.056159420289855,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": 0
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 300,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 197,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 20.3,
+    "rh_pct": 63,
+    "precip_mm": 0.0,
+    "wind_ms": 1.99,
+    "wind_dir_deg": 342
+  }
+}

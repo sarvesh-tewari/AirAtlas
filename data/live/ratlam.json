@@ -1,0 +1,67 @@
+{
+  "city": "Ratlam",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 43.086739130434786,
+      "unit": "µg/m³",
+      "naqi_subindex": 54,
+      "us_subindex": 21
+    },
+    "pm10": {
+      "value": 74.54887681159421,
+      "unit": "µg/m³",
+      "naqi_subindex": 74,
+      "us_subindex": 60
+    },
+    "pm25": {
+      "value": 47.69076086956522,
+      "unit": "µg/m³",
+      "naqi_subindex": 78,
+      "us_subindex": 131
+    },
+    "so2": {
+      "value": 9.623804347826086,
+      "unit": "µg/m³",
+      "naqi_subindex": 11,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 78,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 131,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 26.3,
+    "rh_pct": 48,
+    "precip_mm": 0.0,
+    "wind_ms": 2.82,
+    "wind_dir_deg": 276
+  }
+}

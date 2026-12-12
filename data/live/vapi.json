@@ -1,0 +1,72 @@
+{
+  "city": "Vapi",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 15.533695652173913,
+      "unit": "µg/m³",
+      "naqi_subindex": 19,
+      "us_subindex": 8
+    },
+    "o3": {
+      "value": 9.883695652173913,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 5
+    },
+    "pm10": {
+      "value": 100.1858695652174,
+      "unit": "µg/m³",
+      "naqi_subindex": 100,
+      "us_subindex": 73
+    },
+    "pm25": {
+      "value": 49.84021739130435,
+      "unit": "µg/m³",
+      "naqi_subindex": 81,
+      "us_subindex": 136
+    },
+    "so2": {
+      "value": 12.870652173913042,
+      "unit": "µg/m³",
+      "naqi_subindex": 15,
+      "us_subindex": 6
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 100,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 136,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 30.6,
+    "rh_pct": 44,
+    "precip_mm": 0.0,
+    "wind_ms": 3.24,
+    "wind_dir_deg": 347
+  }
+}

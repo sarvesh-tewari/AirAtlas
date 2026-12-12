@@ -1,0 +1,59 @@
+{
+  "city": "Nandesari",
+  "updated_utc": "2026-12-09T01:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.8895,
+      "unit": "mg/m³",
+      "naqi_subindex": 40,
+      "us_subindex": 8
+    },
+    "no2": {
+      "value": 211.41126623210636,
+      "unit": "µg/m³",
+      "naqi_subindex": 231,
+      "us_subindex": 103
+    },
+    "pm10": {
+      "value": 72.98958333333334,
+      "unit": "µg/m³",
+      "naqi_subindex": 72,
+      "us_subindex": 59
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 231,
+      "category": "Poor",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 103,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 25.1,
+    "rh_pct": 56,
+    "precip_mm": 0.0,
+    "wind_ms": 1.36,
+    "wind_dir_deg": 8
+  }
+}

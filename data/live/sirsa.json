@@ -1,0 +1,78 @@
+{
+  "city": "Sirsa",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 2.891739130434783,
+      "unit": "mg/m³",
+      "naqi_subindex": 110,
+      "us_subindex": 28
+    },
+    "no2": {
+      "value": 22.674855072463767,
+      "unit": "µg/m³",
+      "naqi_subindex": 28,
+      "us_subindex": 11
+    },
+    "o3": {
+      "value": 78.64260869565217,
+      "unit": "µg/m³",
+      "naqi_subindex": 78,
+      "us_subindex": 37
+    },
+    "pm10": {
+      "value": 167.14210144927537,
+      "unit": "µg/m³",
+      "naqi_subindex": 145,
+      "us_subindex": 107
+    },
+    "pm25": {
+      "value": 78.336884057971,
+      "unit": "µg/m³",
+      "naqi_subindex": 159,
+      "us_subindex": 167
+    },
+    "so2": {
+      "value": 44.44409420289855,
+      "unit": "µg/m³",
+      "naqi_subindex": 55,
+      "us_subindex": 23
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 159,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 167,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 19.7,
+    "rh_pct": 59,
+    "precip_mm": 0.0,
+    "wind_ms": 0.97,
+    "wind_dir_deg": 339
+  }
+}

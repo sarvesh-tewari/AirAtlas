@@ -1,0 +1,77 @@
+{
+  "city": "Arrah",
+  "updated_utc": "2026-12-11T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.0272826086956521,
+      "unit": "mg/m³",
+      "naqi_subindex": 50,
+      "us_subindex": 9
+    },
+    "no2": {
+      "value": 5.446739130434783,
+      "unit": "µg/m³",
+      "naqi_subindex": 6,
+      "us_subindex": 2
+    },
+    "o3": {
+      "value": 7.763768115942029,
+      "unit": "µg/m³",
+      "naqi_subindex": 7,
+      "us_subindex": 3
+    },
+    "pm10": {
+      "value": 192.4891304347826,
+      "unit": "µg/m³",
+      "naqi_subindex": 161,
+      "us_subindex": 119
+    },
+    "pm25": {
+      "value": 107.75,
+      "unit": "µg/m³",
+      "naqi_subindex": 256,
+      "us_subindex": 188
+    },
+    "so2": {
+      "value": 4.182608695652174,
+      "unit": "µg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 256,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 188,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.5,
+    "rh_pct": 62,
+    "precip_mm": 0.0,
+    "wind_ms": 3.38,
+    "wind_dir_deg": 66
+  }
+}
