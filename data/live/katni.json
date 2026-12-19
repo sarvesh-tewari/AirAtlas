@@ -1,0 +1,77 @@
+{
+  "city": "Katni",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.6081944444444443,
+      "unit": "mg/m³",
+      "naqi_subindex": 78,
+      "us_subindex": 16
+    },
+    "no2": {
+      "value": 38.56944444444444,
+      "unit": "µg/m³",
+      "naqi_subindex": 48,
+      "us_subindex": 19
+    },
+    "o3": {
+      "value": 25.296180555555555,
+      "unit": "µg/m³",
+      "naqi_subindex": 25,
+      "us_subindex": 11
+    },
+    "pm10": {
+      "value": 190.7847222222222,
+      "unit": "µg/m³",
+      "naqi_subindex": 160,
+      "us_subindex": 118
+    },
+    "pm25": {
+      "value": 112.69444444444444,
+      "unit": "µg/m³",
+      "naqi_subindex": 273,
+      "us_subindex": 191
+    },
+    "so2": {
+      "value": 18.080902777777776,
+      "unit": "µg/m³",
+      "naqi_subindex": 23,
+      "us_subindex": 9
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 273,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 191,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 21.3,
+    "rh_pct": 41,
+    "precip_mm": 0.0,
+    "wind_ms": 0.72,
+    "wind_dir_deg": 12
+  }
+}

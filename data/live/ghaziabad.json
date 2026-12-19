@@ -1,0 +1,78 @@
+{
+  "city": "Ghaziabad",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 5,
+  "pollutants": {
+    "co": {
+      "value": 1.2925694444444444,
+      "unit": "mg/m³",
+      "naqi_subindex": 56,
+      "us_subindex": 13
+    },
+    "no2": {
+      "value": 58.39050347222223,
+      "unit": "µg/m³",
+      "naqi_subindex": 72,
+      "us_subindex": 29
+    },
+    "o3": {
+      "value": 20.941770833333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 9
+    },
+    "pm10": {
+      "value": 123.96527777777777,
+      "unit": "µg/m³",
+      "naqi_subindex": 116,
+      "us_subindex": 85
+    },
+    "pm25": {
+      "value": 73.27083333333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 142,
+      "us_subindex": 163
+    },
+    "so2": {
+      "value": 7.387743055555556,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 142,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 163,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.5,
+    "rh_pct": 57,
+    "precip_mm": 0.0,
+    "wind_ms": 0.68,
+    "wind_dir_deg": 343
+  }
+}

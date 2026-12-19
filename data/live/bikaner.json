@@ -1,0 +1,77 @@
+{
+  "city": "Bikaner",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.705909090909091,
+      "unit": "mg/m³",
+      "naqi_subindex": 84,
+      "us_subindex": 16
+    },
+    "no2": {
+      "value": 51.54420289855072,
+      "unit": "µg/m³",
+      "naqi_subindex": 64,
+      "us_subindex": 25
+    },
+    "o3": {
+      "value": 68.86931818181819,
+      "unit": "µg/m³",
+      "naqi_subindex": 68,
+      "us_subindex": 32
+    },
+    "pm10": {
+      "value": 305.82954545454544,
+      "unit": "µg/m³",
+      "naqi_subindex": 255,
+      "us_subindex": 176
+    },
+    "pm25": {
+      "value": 99.7840909090909,
+      "unit": "µg/m³",
+      "naqi_subindex": 228,
+      "us_subindex": 182
+    },
+    "so2": {
+      "value": 7.014772727272727,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 255,
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 182,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 22.6,
+    "rh_pct": 32,
+    "precip_mm": 0.0,
+    "wind_ms": 0.55,
+    "wind_dir_deg": 185
+  }
+}

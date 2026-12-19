@@ -1,0 +1,79 @@
+{
+  "city": "Rajsamand",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.8227083333333334,
+      "unit": "mg/m³",
+      "naqi_subindex": 40,
+      "us_subindex": 8
+    },
+    "no2": {
+      "value": 35.844202898550726,
+      "unit": "µg/m³",
+      "naqi_subindex": 44,
+      "us_subindex": 18
+    },
+    "o3": {
+      "value": 64.20686274509804,
+      "unit": "µg/m³",
+      "naqi_subindex": 64,
+      "us_subindex": 30
+    },
+    "pm10": {
+      "value": 77.00694444444444,
+      "unit": "µg/m³",
+      "naqi_subindex": 77,
+      "us_subindex": 62
+    },
+    "pm25": {
+      "value": 46.1875,
+      "unit": "µg/m³",
+      "naqi_subindex": 76,
+      "us_subindex": 127
+    },
+    "so2": {
+      "value": 7.71875,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 77,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 127,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 22.7,
+    "rh_pct": 27,
+    "precip_mm": 0.0,
+    "wind_ms": 1.36,
+    "wind_dir_deg": 144
+  }
+}

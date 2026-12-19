@@ -1,0 +1,57 @@
+{
+  "city": "Dhanbad",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.18166666666666667,
+      "unit": "mg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": 1
+    },
+    "no2": {
+      "value": 128.57208333333332,
+      "unit": "µg/m³",
+      "naqi_subindex": 148,
+      "us_subindex": 66
+    },
+    "o3": {
+      "value": 39.516875,
+      "unit": "µg/m³",
+      "naqi_subindex": 39,
+      "us_subindex": 19
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": null,
+      "category": null,
+      "dominant": [],
+      "valid": false
+    },
+    "us": {
+      "index": 66,
+      "category": "Moderate",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 20.0,
+    "rh_pct": 39,
+    "precip_mm": 0.0,
+    "wind_ms": 2.45,
+    "wind_dir_deg": 327
+  }
+}

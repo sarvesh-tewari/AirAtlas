@@ -1,0 +1,60 @@
+{
+  "city": "Ratlam",
+  "updated_utc": "2026-12-13T06:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 48.244791666666664,
+      "unit": "µg/m³",
+      "naqi_subindex": 60,
+      "us_subindex": 24
+    },
+    "pm25": {
+      "value": 48.470416666666665,
+      "unit": "µg/m³",
+      "naqi_subindex": 80,
+      "us_subindex": 133
+    },
+    "so2": {
+      "value": 9.038333333333332,
+      "unit": "µg/m³",
+      "naqi_subindex": 11,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 80,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 133,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "no2",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 24.2,
+    "rh_pct": 36,
+    "precip_mm": 0.0,
+    "wind_ms": 1.69,
+    "wind_dir_deg": 19
+  }
+}

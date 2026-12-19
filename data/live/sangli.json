@@ -1,0 +1,77 @@
+{
+  "city": "Sangli",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.0515625,
+      "unit": "mg/m³",
+      "naqi_subindex": 50,
+      "us_subindex": 10
+    },
+    "no2": {
+      "value": 11.5678125,
+      "unit": "µg/m³",
+      "naqi_subindex": 14,
+      "us_subindex": 6
+    },
+    "o3": {
+      "value": 20.510833333333334,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 9
+    },
+    "pm10": {
+      "value": 109.06178571428572,
+      "unit": "µg/m³",
+      "naqi_subindex": 106,
+      "us_subindex": 78
+    },
+    "pm25": {
+      "value": 85.09912698412698,
+      "unit": "µg/m³",
+      "naqi_subindex": 183,
+      "us_subindex": 172
+    },
+    "so2": {
+      "value": 7.9478125,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 183,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 172,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 29.6,
+    "rh_pct": 33,
+    "precip_mm": 0.0,
+    "wind_ms": 2.89,
+    "wind_dir_deg": 100
+  }
+}

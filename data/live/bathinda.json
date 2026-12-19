@@ -1,0 +1,59 @@
+{
+  "city": "Bathinda",
+  "updated_utc": "2026-12-04T05:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 50.98483712873698,
+      "unit": "µg/m³",
+      "naqi_subindex": 62,
+      "us_subindex": 25
+    },
+    "pm25": {
+      "value": 0.5262083333333334,
+      "unit": "µg/m³",
+      "naqi_subindex": 0,
+      "us_subindex": 3
+    },
+    "so2": {
+      "value": 12.857599295614634,
+      "unit": "µg/m³",
+      "naqi_subindex": 15,
+      "us_subindex": 6
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 62,
+      "category": "Satisfactory",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 25,
+      "category": "Good",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.8,
+    "rh_pct": 89,
+    "precip_mm": 0.0,
+    "wind_ms": 2.72,
+    "wind_dir_deg": 44
+  }
+}

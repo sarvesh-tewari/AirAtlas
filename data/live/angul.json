@@ -1,0 +1,77 @@
+{
+  "city": "Angul",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.3863541666666668,
+      "unit": "mg/m³",
+      "naqi_subindex": 62,
+      "us_subindex": 14
+    },
+    "no2": {
+      "value": 51.442708333333336,
+      "unit": "µg/m³",
+      "naqi_subindex": 64,
+      "us_subindex": 25
+    },
+    "o3": {
+      "value": 36.316319444444446,
+      "unit": "µg/m³",
+      "naqi_subindex": 36,
+      "us_subindex": 17
+    },
+    "pm10": {
+      "value": 177.04166666666666,
+      "unit": "µg/m³",
+      "naqi_subindex": 151,
+      "us_subindex": 112
+    },
+    "pm25": {
+      "value": 103.86458333333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 242,
+      "us_subindex": 185
+    },
+    "so2": {
+      "value": 63.72291666666666,
+      "unit": "µg/m³",
+      "naqi_subindex": 79,
+      "us_subindex": 34
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 242,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 185,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.3,
+    "rh_pct": 52,
+    "precip_mm": 0.0,
+    "wind_ms": 1.23,
+    "wind_dir_deg": 122
+  }
+}

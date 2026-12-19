@@ -1,0 +1,77 @@
+{
+  "city": "Talcher",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.6807291666666666,
+      "unit": "mg/m³",
+      "naqi_subindex": 30,
+      "us_subindex": 6
+    },
+    "no2": {
+      "value": 41.196979166666665,
+      "unit": "µg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 20
+    },
+    "o3": {
+      "value": 21.0575,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 9
+    },
+    "pm10": {
+      "value": 184.18166666666664,
+      "unit": "µg/m³",
+      "naqi_subindex": 156,
+      "us_subindex": 115
+    },
+    "pm25": {
+      "value": 110.92302083333334,
+      "unit": "µg/m³",
+      "naqi_subindex": 266,
+      "us_subindex": 190
+    },
+    "so2": {
+      "value": 29.088125,
+      "unit": "µg/m³",
+      "naqi_subindex": 36,
+      "us_subindex": 16
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 266,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 190,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.1,
+    "rh_pct": 59,
+    "precip_mm": 0.0,
+    "wind_ms": 0.21,
+    "wind_dir_deg": 315
+  }
+}

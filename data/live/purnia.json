@@ -1,0 +1,78 @@
+{
+  "city": "Purnia",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.4116666666666664,
+      "unit": "mg/m³",
+      "naqi_subindex": 67,
+      "us_subindex": 14
+    },
+    "no2": {
+      "value": 14.424305555555556,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 7
+    },
+    "o3": {
+      "value": 6.468055555555555,
+      "unit": "µg/m³",
+      "naqi_subindex": 6,
+      "us_subindex": 3
+    },
+    "pm10": {
+      "value": 127.84782608695652,
+      "unit": "µg/m³",
+      "naqi_subindex": 118,
+      "us_subindex": 87
+    },
+    "pm25": {
+      "value": 77.15217391304348,
+      "unit": "µg/m³",
+      "naqi_subindex": 156,
+      "us_subindex": 166
+    },
+    "so2": {
+      "value": 16.12638888888889,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 9
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 156,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 166,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 20.1,
+    "rh_pct": 52,
+    "precip_mm": 0.0,
+    "wind_ms": 1.21,
+    "wind_dir_deg": 330
+  }
+}

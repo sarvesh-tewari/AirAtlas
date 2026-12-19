@@ -1,0 +1,77 @@
+{
+  "city": "Charkhi Dadri",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 3.321284722222222,
+      "unit": "mg/m³",
+      "naqi_subindex": 116,
+      "us_subindex": 32
+    },
+    "no2": {
+      "value": 12.331215277777778,
+      "unit": "µg/m³",
+      "naqi_subindex": 15,
+      "us_subindex": 6
+    },
+    "o3": {
+      "value": 25.433819444444442,
+      "unit": "µg/m³",
+      "naqi_subindex": 25,
+      "us_subindex": 11
+    },
+    "pm10": {
+      "value": 194.72272727272727,
+      "unit": "µg/m³",
+      "naqi_subindex": 163,
+      "us_subindex": 120
+    },
+    "pm25": {
+      "value": 118.51893939393939,
+      "unit": "µg/m³",
+      "naqi_subindex": 293,
+      "us_subindex": 195
+    },
+    "so2": {
+      "value": 6.270208333333334,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 293,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 195,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 18.6,
+    "rh_pct": 53,
+    "precip_mm": 0.0,
+    "wind_ms": 0.35,
+    "wind_dir_deg": 315
+  }
+}

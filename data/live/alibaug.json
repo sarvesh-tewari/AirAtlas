@@ -1,0 +1,73 @@
+{
+  "city": "Alibaug",
+  "updated_utc": "2026-12-18T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "pm25": {
+      "value": 77.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 156,
+      "us_subindex": 166
+    },
+    "so2": {
+      "value": 16.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 9
+    },
+    "o3": {
+      "value": 142.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 162,
+      "us_subindex": 105
+    },
+    "no2": {
+      "value": 61.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 76,
+      "us_subindex": 30
+    },
+    "pm10": {
+      "value": 105.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 104,
+      "us_subindex": 76
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 162,
+      "category": "Moderate",
+      "dominant": [
+        "o3"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 166,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25",
+        "o3",
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 24.8,
+    "rh_pct": 74,
+    "precip_mm": 0.0,
+    "wind_ms": 2.78,
+    "wind_dir_deg": 346
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "city": "Guwahati",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 4,
+  "pollutants": {
+    "co": {
+      "value": 1.1000694444444445,
+      "unit": "mg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 10
+    },
+    "o3": {
+      "value": 13.839374999999999,
+      "unit": "µg/m³",
+      "naqi_subindex": 13,
+      "us_subindex": 6
+    },
+    "pm10": {
+      "value": 102.0748263888889,
+      "unit": "µg/m³",
+      "naqi_subindex": 102,
+      "us_subindex": 74
+    },
+    "pm25": {
+      "value": 45.10539930555556,
+      "unit": "µg/m³",
+      "naqi_subindex": 75,
+      "us_subindex": 125
+    },
+    "so2": {
+      "value": 23.89046875,
+      "unit": "µg/m³",
+      "naqi_subindex": 29,
+      "us_subindex": 13
+    },
+    "no2": {
+      "value": 2.4858333333333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": 1
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 102,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 125,
+      "category": "Unhealthy for Sensitive Groups",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 20.5,
+    "rh_pct": 54,
+    "precip_mm": 0.0,
+    "wind_ms": 2.32,
+    "wind_dir_deg": 57
+  }
+}

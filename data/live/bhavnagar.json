@@ -1,0 +1,78 @@
+{
+  "city": "Bhavnagar",
+  "updated_utc": "2026-12-18T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "so2": {
+      "value": 9.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 11,
+      "us_subindex": 4
+    },
+    "pm25": {
+      "value": 57.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 95,
+      "us_subindex": 152
+    },
+    "no2": {
+      "value": 65.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 81,
+      "us_subindex": 32
+    },
+    "o3": {
+      "value": 49.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 49,
+      "us_subindex": 22
+    },
+    "nh3": {
+      "value": 7.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 2,
+      "us_subindex": null
+    },
+    "pm10": {
+      "value": 72.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 72,
+      "us_subindex": 59
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 95,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 152,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25",
+        "no2"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 25.0,
+    "rh_pct": 50,
+    "precip_mm": 0.0,
+    "wind_ms": 4.1,
+    "wind_dir_deg": 30
+  }
+}

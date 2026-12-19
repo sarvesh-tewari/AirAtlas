@@ -1,0 +1,77 @@
+{
+  "city": "Hanumangarh",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.304513888888889,
+      "unit": "mg/m³",
+      "naqi_subindex": 62,
+      "us_subindex": 13
+    },
+    "no2": {
+      "value": 11.613194444444444,
+      "unit": "µg/m³",
+      "naqi_subindex": 14,
+      "us_subindex": 6
+    },
+    "o3": {
+      "value": 30.270833333333332,
+      "unit": "µg/m³",
+      "naqi_subindex": 30,
+      "us_subindex": 14
+    },
+    "pm10": {
+      "value": 233.09375,
+      "unit": "µg/m³",
+      "naqi_subindex": 189,
+      "us_subindex": 140
+    },
+    "pm25": {
+      "value": 73.28819444444444,
+      "unit": "µg/m³",
+      "naqi_subindex": 142,
+      "us_subindex": 163
+    },
+    "so2": {
+      "value": 6.948263888888889,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 189,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 163,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 19.9,
+    "rh_pct": 45,
+    "precip_mm": 0.0,
+    "wind_ms": 0.22,
+    "wind_dir_deg": 153
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "city": "Sawai Madhopur",
+  "updated_utc": "2026-12-18T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.1909722222222223,
+      "unit": "mg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 11
+    },
+    "no2": {
+      "value": 34.28068181818182,
+      "unit": "µg/m³",
+      "naqi_subindex": 43,
+      "us_subindex": 17
+    },
+    "o3": {
+      "value": 41.04637681159421,
+      "unit": "µg/m³",
+      "naqi_subindex": 41,
+      "us_subindex": 19
+    },
+    "pm10": {
+      "value": 152.29166666666666,
+      "unit": "µg/m³",
+      "naqi_subindex": 135,
+      "us_subindex": 99
+    },
+    "pm25": {
+      "value": 75.95075757575758,
+      "unit": "µg/m³",
+      "naqi_subindex": 149,
+      "us_subindex": 165
+    },
+    "so2": {
+      "value": 9.21340579710145,
+      "unit": "µg/m³",
+      "naqi_subindex": 11,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 149,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 165,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 20.5,
+    "rh_pct": 61,
+    "precip_mm": 0.0,
+    "wind_ms": 1.11,
+    "wind_dir_deg": 252
+  }
+}
