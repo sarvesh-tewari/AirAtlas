@@ -1,0 +1,77 @@
+{
+  "city": "Barmer",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "o3": {
+      "value": 115.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 122,
+      "us_subindex": 61
+    },
+    "pm25": {
+      "value": 125.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 304,
+      "us_subindex": 200
+    },
+    "pm10": {
+      "value": 125.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 117,
+      "us_subindex": 86
+    },
+    "no2": {
+      "value": 18.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 23,
+      "us_subindex": 8
+    },
+    "nh3": {
+      "value": 5.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 16.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 9
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 304,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 200,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.4,
+    "rh_pct": 39,
+    "precip_mm": 0.0,
+    "wind_ms": 1.69,
+    "wind_dir_deg": 304
+  }
+}

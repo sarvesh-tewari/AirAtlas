@@ -1,0 +1,77 @@
+{
+  "city": "Ambernath",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "so2": {
+      "value": 28.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 35,
+      "us_subindex": 14
+    },
+    "pm25": {
+      "value": 96.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 218,
+      "us_subindex": 179
+    },
+    "o3": {
+      "value": 120.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 129,
+      "us_subindex": 71
+    },
+    "pm10": {
+      "value": 138.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 126,
+      "us_subindex": 92
+    },
+    "nh3": {
+      "value": 1.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 0,
+      "us_subindex": null
+    },
+    "no2": {
+      "value": 7.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 9,
+      "us_subindex": 3
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 218,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 179,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 26.0,
+    "rh_pct": 43,
+    "precip_mm": 0.0,
+    "wind_ms": 3.41,
+    "wind_dir_deg": 325
+  }
+}

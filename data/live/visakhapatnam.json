@@ -1,0 +1,77 @@
+{
+  "city": "Visakhapatnam",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 4,
+  "pollutants": {
+    "no2": {
+      "value": 37.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 46,
+      "us_subindex": 18
+    },
+    "so2": {
+      "value": 38.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 48,
+      "us_subindex": 20
+    },
+    "o3": {
+      "value": 23.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 23,
+      "us_subindex": 10
+    },
+    "pm25": {
+      "value": 156.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 328,
+      "us_subindex": 231
+    },
+    "nh3": {
+      "value": 0.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 0,
+      "us_subindex": null
+    },
+    "pm10": {
+      "value": 172.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 148,
+      "us_subindex": 109
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 328,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 231,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.9,
+    "rh_pct": 75,
+    "precip_mm": 0.0,
+    "wind_ms": 2.76,
+    "wind_dir_deg": 68
+  }
+}

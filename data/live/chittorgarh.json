@@ -1,0 +1,77 @@
+{
+  "city": "Chittorgarh",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "pm10": {
+      "value": 175.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 150,
+      "us_subindex": 111
+    },
+    "so2": {
+      "value": 17.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 9
+    },
+    "pm25": {
+      "value": 147.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 321,
+      "us_subindex": 222
+    },
+    "nh3": {
+      "value": 13.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": null
+    },
+    "no2": {
+      "value": 51.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 64,
+      "us_subindex": 25
+    },
+    "o3": {
+      "value": 122.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 132,
+      "us_subindex": 74
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 321,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 222,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 21.1,
+    "rh_pct": 54,
+    "precip_mm": 0.0,
+    "wind_ms": 2.97,
+    "wind_dir_deg": 186
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "city": "Jaisalmer",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "pm25": {
+      "value": 164.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 334,
+      "us_subindex": 239
+    },
+    "pm10": {
+      "value": 182.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 155,
+      "us_subindex": 114
+    },
+    "no2": {
+      "value": 50.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 62,
+      "us_subindex": 25
+    },
+    "nh3": {
+      "value": 13.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 8.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 10,
+      "us_subindex": 4
+    },
+    "o3": {
+      "value": 82.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 82,
+      "us_subindex": 38
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 334,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 239,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 14.9,
+    "rh_pct": 41,
+    "precip_mm": 0.0,
+    "wind_ms": 1.61,
+    "wind_dir_deg": 275
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "city": "Jabalpur",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 4,
+  "pollutants": {
+    "nh3": {
+      "value": 2.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "pm25": {
+      "value": 71.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 135,
+      "us_subindex": 162
+    },
+    "pm10": {
+      "value": 93.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 93,
+      "us_subindex": 70
+    },
+    "no2": {
+      "value": 41.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 51,
+      "us_subindex": 21
+    },
+    "so2": {
+      "value": 12.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 15,
+      "us_subindex": 6
+    },
+    "o3": {
+      "value": 48.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 48,
+      "us_subindex": 22
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 135,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 162,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 23.0,
+    "rh_pct": 55,
+    "precip_mm": 0.0,
+    "wind_ms": 2.76,
+    "wind_dir_deg": 176
+  }
+}

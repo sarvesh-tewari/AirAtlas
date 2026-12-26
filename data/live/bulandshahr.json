@@ -1,0 +1,71 @@
+{
+  "city": "Bulandshahr",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "pm10": {
+      "value": 119.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 113,
+      "us_subindex": 83
+    },
+    "o3": {
+      "value": 89.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 89,
+      "us_subindex": 42
+    },
+    "no2": {
+      "value": 18.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 23,
+      "us_subindex": 8
+    },
+    "so2": {
+      "value": 17.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 9
+    },
+    "nh3": {
+      "value": 18.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": null
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 113,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 83,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 19.8,
+    "rh_pct": 79,
+    "precip_mm": 0.0,
+    "wind_ms": 3.13,
+    "wind_dir_deg": 115
+  }
+}

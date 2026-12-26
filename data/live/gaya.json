@@ -1,0 +1,77 @@
+{
+  "city": "Gaya",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 2,
+  "pollutants": {
+    "o3": {
+      "value": 47.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 47,
+      "us_subindex": 21
+    },
+    "pm25": {
+      "value": 122.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 302,
+      "us_subindex": 198
+    },
+    "nh3": {
+      "value": 4.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "pm10": {
+      "value": 142.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 128,
+      "us_subindex": 94
+    },
+    "so2": {
+      "value": 28.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 35,
+      "us_subindex": 14
+    },
+    "no2": {
+      "value": 19.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 24,
+      "us_subindex": 9
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 302,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 198,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 19.9,
+    "rh_pct": 79,
+    "precip_mm": 0.0,
+    "wind_ms": 1.84,
+    "wind_dir_deg": 43
+  }
+}

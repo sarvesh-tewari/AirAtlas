@@ -1,0 +1,77 @@
+{
+  "city": "Pimpri-Chinchwad",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 7,
+  "pollutants": {
+    "no2": {
+      "value": 85.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 105,
+      "us_subindex": 42
+    },
+    "o3": {
+      "value": 46.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 46,
+      "us_subindex": 21
+    },
+    "pm25": {
+      "value": 97.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 221,
+      "us_subindex": 180
+    },
+    "pm10": {
+      "value": 163.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 142,
+      "us_subindex": 105
+    },
+    "nh3": {
+      "value": 8.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 2,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 1.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": 0
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 221,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 180,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 24.7,
+    "rh_pct": 54,
+    "precip_mm": 0.0,
+    "wind_ms": 1.68,
+    "wind_dir_deg": 297
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "city": "Patiala",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 16.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 8
+    },
+    "pm25": {
+      "value": 72.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 139,
+      "us_subindex": 163
+    },
+    "nh3": {
+      "value": 6.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 2,
+      "us_subindex": null
+    },
+    "o3": {
+      "value": 150.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 173,
+      "us_subindex": 119
+    },
+    "pm10": {
+      "value": 114.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 110,
+      "us_subindex": 80
+    },
+    "so2": {
+      "value": 47.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 59,
+      "us_subindex": 24
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 173,
+      "category": "Moderate",
+      "dominant": [
+        "o3"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 163,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25",
+        "o3"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.9,
+    "rh_pct": 96,
+    "precip_mm": 0.0,
+    "wind_ms": 2.62,
+    "wind_dir_deg": 296
+  }
+}

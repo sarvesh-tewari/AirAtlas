@@ -1,0 +1,79 @@
+{
+  "city": "Kolkata",
+  "updated_utc": "2026-12-26T12:30:00Z",
+  "source": "cpcb",
+  "n_stations": 7,
+  "pollutants": {
+    "so2": {
+      "value": 11.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 14,
+      "us_subindex": 6
+    },
+    "o3": {
+      "value": 41.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 41,
+      "us_subindex": 19
+    },
+    "pm10": {
+      "value": 141.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 128,
+      "us_subindex": 94
+    },
+    "nh3": {
+      "value": 20.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 5,
+      "us_subindex": null
+    },
+    "no2": {
+      "value": 86.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 106,
+      "us_subindex": 42
+    },
+    "pm25": {
+      "value": 79.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 162,
+      "us_subindex": 167
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 162,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 167,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "no2",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 22.2,
+    "rh_pct": 77,
+    "precip_mm": 0.0,
+    "wind_ms": 0.51,
+    "wind_dir_deg": 61
+  }
+}
