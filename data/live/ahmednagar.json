@@ -1,0 +1,77 @@
+{
+  "city": "Ahmednagar",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "pm25": {
+      "value": 101.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 235,
+      "us_subindex": 183
+    },
+    "no2": {
+      "value": 16.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 8
+    },
+    "o3": {
+      "value": 44.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 44,
+      "us_subindex": 20
+    },
+    "nh3": {
+      "value": 3.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 2.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": 0
+    },
+    "pm10": {
+      "value": 124.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 116,
+      "us_subindex": 85
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 235,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 183,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 24.7,
+    "rh_pct": 47,
+    "precip_mm": 0.0,
+    "wind_ms": 2.37,
+    "wind_dir_deg": 72
+  }
+}

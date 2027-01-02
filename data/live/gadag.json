@@ -1,0 +1,59 @@
+{
+  "city": "Gadag",
+  "updated_utc": "2026-11-30T22:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 0.9114351851851852,
+      "unit": "mg/m³",
+      "naqi_subindex": 45,
+      "us_subindex": 8
+    },
+    "o3": {
+      "value": 21.189814814814817,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 9
+    },
+    "pm25": {
+      "value": 19.306527777777777,
+      "unit": "µg/m³",
+      "naqi_subindex": 32,
+      "us_subindex": 70
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 45,
+      "category": "Good",
+      "dominant": [
+        "co"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 70,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 25.0,
+    "rh_pct": 57,
+    "precip_mm": 0.0,
+    "wind_ms": 3.95,
+    "wind_dir_deg": 89
+  }
+}

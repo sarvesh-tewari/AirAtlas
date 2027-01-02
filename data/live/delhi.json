@@ -1,0 +1,77 @@
+{
+  "city": "Delhi",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 58,
+  "pollutants": {
+    "o3": {
+      "value": 37.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 37,
+      "us_subindex": 18
+    },
+    "so2": {
+      "value": 13.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 16,
+      "us_subindex": 6
+    },
+    "pm10": {
+      "value": 187.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 158,
+      "us_subindex": 117
+    },
+    "nh3": {
+      "value": 10.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": null
+    },
+    "no2": {
+      "value": 50.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 62,
+      "us_subindex": 25
+    },
+    "pm25": {
+      "value": 172.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 340,
+      "us_subindex": 247
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 340,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 247,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 14.8,
+    "rh_pct": 73,
+    "precip_mm": 0.0,
+    "wind_ms": 1.42,
+    "wind_dir_deg": 302
+  }
+}

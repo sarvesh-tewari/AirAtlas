@@ -1,0 +1,77 @@
+{
+  "city": "Jalna",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 33.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 41,
+      "us_subindex": 16
+    },
+    "o3": {
+      "value": 76.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 76,
+      "us_subindex": 35
+    },
+    "pm25": {
+      "value": 97.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 221,
+      "us_subindex": 180
+    },
+    "pm10": {
+      "value": 118.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 112,
+      "us_subindex": 82
+    },
+    "nh3": {
+      "value": 4.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 10.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 13,
+      "us_subindex": 4
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 221,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 180,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 24.7,
+    "rh_pct": 49,
+    "precip_mm": 0.0,
+    "wind_ms": 2.42,
+    "wind_dir_deg": 97
+  }
+}

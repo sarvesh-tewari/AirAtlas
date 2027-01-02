@@ -1,0 +1,77 @@
+{
+  "city": "Katihar",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "so2": {
+      "value": 17.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 21,
+      "us_subindex": 9
+    },
+    "nh3": {
+      "value": 1.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 0,
+      "us_subindex": null
+    },
+    "pm25": {
+      "value": 96.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 218,
+      "us_subindex": 179
+    },
+    "pm10": {
+      "value": 144.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 130,
+      "us_subindex": 95
+    },
+    "o3": {
+      "value": 30.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 30,
+      "us_subindex": 14
+    },
+    "no2": {
+      "value": 10.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 13,
+      "us_subindex": 5
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 218,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 179,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.6,
+    "rh_pct": 88,
+    "precip_mm": 0.0,
+    "wind_ms": 2.27,
+    "wind_dir_deg": 262
+  }
+}

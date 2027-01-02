@@ -1,0 +1,77 @@
+{
+  "city": "Ghaziabad",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 10,
+  "pollutants": {
+    "pm10": {
+      "value": 120.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 114,
+      "us_subindex": 83
+    },
+    "no2": {
+      "value": 37.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 46,
+      "us_subindex": 18
+    },
+    "nh3": {
+      "value": 5.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "o3": {
+      "value": 50.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 50,
+      "us_subindex": 23
+    },
+    "so2": {
+      "value": 14.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 7
+    },
+    "pm25": {
+      "value": 118.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 293,
+      "us_subindex": 195
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 293,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 195,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 13.9,
+    "rh_pct": 80,
+    "precip_mm": 0.0,
+    "wind_ms": 1.81,
+    "wind_dir_deg": 309
+  }
+}

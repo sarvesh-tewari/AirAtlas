@@ -1,0 +1,77 @@
+{
+  "city": "Gwalior",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 3,
+  "pollutants": {
+    "so2": {
+      "value": 21.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 26,
+      "us_subindex": 11
+    },
+    "o3": {
+      "value": 74.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 74,
+      "us_subindex": 34
+    },
+    "pm10": {
+      "value": 161.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 141,
+      "us_subindex": 104
+    },
+    "pm25": {
+      "value": 122.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 302,
+      "us_subindex": 198
+    },
+    "nh3": {
+      "value": 3.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "no2": {
+      "value": 61.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 76,
+      "us_subindex": 30
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 302,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 198,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.4,
+    "rh_pct": 56,
+    "precip_mm": 0.0,
+    "wind_ms": 0.1,
+    "wind_dir_deg": 270
+  }
+}

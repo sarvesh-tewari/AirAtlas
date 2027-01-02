@@ -1,0 +1,77 @@
+{
+  "city": "Karauli",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "nh3": {
+      "value": 23.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 6,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 8.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 10,
+      "us_subindex": 4
+    },
+    "o3": {
+      "value": 69.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 69,
+      "us_subindex": 32
+    },
+    "no2": {
+      "value": 55.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 69,
+      "us_subindex": 27
+    },
+    "pm25": {
+      "value": 94.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 211,
+      "us_subindex": 178
+    },
+    "pm10": {
+      "value": 140.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 127,
+      "us_subindex": 93
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 211,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 178,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.2,
+    "rh_pct": 59,
+    "precip_mm": 0.0,
+    "wind_ms": 1.21,
+    "wind_dir_deg": 38
+  }
+}

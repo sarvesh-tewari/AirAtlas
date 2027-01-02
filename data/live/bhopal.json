@@ -1,0 +1,77 @@
+{
+  "city": "Bhopal",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 3,
+  "pollutants": {
+    "pm10": {
+      "value": 76.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 76,
+      "us_subindex": 61
+    },
+    "nh3": {
+      "value": 4.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 23.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 29,
+      "us_subindex": 11
+    },
+    "pm25": {
+      "value": 60.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 100,
+      "us_subindex": 154
+    },
+    "o3": {
+      "value": 75.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 75,
+      "us_subindex": 35
+    },
+    "no2": {
+      "value": 49.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 61,
+      "us_subindex": 25
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 100,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 154,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 17.2,
+    "rh_pct": 62,
+    "precip_mm": 0.0,
+    "wind_ms": 1.76,
+    "wind_dir_deg": 70
+  }
+}

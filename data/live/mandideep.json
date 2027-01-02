@@ -1,0 +1,77 @@
+{
+  "city": "Mandideep",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 63.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 79,
+      "us_subindex": 31
+    },
+    "nh3": {
+      "value": 13.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": null
+    },
+    "pm25": {
+      "value": 111.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 269,
+      "us_subindex": 190
+    },
+    "pm10": {
+      "value": 139.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 126,
+      "us_subindex": 93
+    },
+    "so2": {
+      "value": 33.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 41,
+      "us_subindex": 17
+    },
+    "o3": {
+      "value": 31.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 31,
+      "us_subindex": 14
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 269,
+      "category": "Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 190,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 16.2,
+    "rh_pct": 73,
+    "precip_mm": 0.0,
+    "wind_ms": 1.52,
+    "wind_dir_deg": 46
+  }
+}

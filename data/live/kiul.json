@@ -1,0 +1,77 @@
+{
+  "city": "Kiul",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "no2": {
+      "value": 37.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 46,
+      "us_subindex": 18
+    },
+    "pm25": {
+      "value": 138.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 314,
+      "us_subindex": 213
+    },
+    "so2": {
+      "value": 6.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 8,
+      "us_subindex": 3
+    },
+    "pm10": {
+      "value": 151.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 134,
+      "us_subindex": 99
+    },
+    "o3": {
+      "value": 83.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 83,
+      "us_subindex": 39
+    },
+    "nh3": {
+      "value": 5.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 1,
+      "us_subindex": null
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 314,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 213,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Very Poor",
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 14.3,
+    "rh_pct": 84,
+    "precip_mm": 0.0,
+    "wind_ms": 0.0,
+    "wind_dir_deg": 270
+  }
+}

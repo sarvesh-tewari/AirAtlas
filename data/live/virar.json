@@ -1,0 +1,78 @@
+{
+  "city": "Virar",
+  "updated_utc": "2026-12-30T14:30:00Z",
+  "source": "openaq",
+  "n_stations": 1,
+  "pollutants": {
+    "co": {
+      "value": 1.3028125,
+      "unit": "mg/m³",
+      "naqi_subindex": 62,
+      "us_subindex": 13
+    },
+    "no2": {
+      "value": 37.783854166666664,
+      "unit": "µg/m³",
+      "naqi_subindex": 46,
+      "us_subindex": 19
+    },
+    "o3": {
+      "value": 43.75,
+      "unit": "µg/m³",
+      "naqi_subindex": 43,
+      "us_subindex": 20
+    },
+    "pm10": {
+      "value": 127.53463541666667,
+      "unit": "µg/m³",
+      "naqi_subindex": 118,
+      "us_subindex": 87
+    },
+    "pm25": {
+      "value": 61.21864583333333,
+      "unit": "µg/m³",
+      "naqi_subindex": 101,
+      "us_subindex": 155
+    },
+    "so2": {
+      "value": 3.7745833333333336,
+      "unit": "µg/m³",
+      "naqi_subindex": 4,
+      "us_subindex": 1
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 118,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 155,
+      "category": "Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10",
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 25.5,
+    "rh_pct": 69,
+    "precip_mm": 0.0,
+    "wind_ms": 2.05,
+    "wind_dir_deg": 360
+  }
+}

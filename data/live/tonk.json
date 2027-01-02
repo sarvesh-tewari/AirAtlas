@@ -1,0 +1,77 @@
+{
+  "city": "Tonk",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "pm25": {
+      "value": 186.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 351,
+      "us_subindex": 261
+    },
+    "pm10": {
+      "value": 239.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 193,
+      "us_subindex": 143
+    },
+    "nh3": {
+      "value": 15.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 4,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 3.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 4,
+      "us_subindex": 1
+    },
+    "o3": {
+      "value": 66.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 66,
+      "us_subindex": 31
+    },
+    "no2": {
+      "value": 60.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 75,
+      "us_subindex": 29
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 351,
+      "category": "Very Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 261,
+      "category": "Very Unhealthy",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Extremely Poor",
+      "category": "Extremely Poor",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 15.2,
+    "rh_pct": 67,
+    "precip_mm": 0.0,
+    "wind_ms": 1.25,
+    "wind_dir_deg": 53
+  }
+}

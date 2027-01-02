@@ -1,0 +1,79 @@
+{
+  "city": "Raebareli",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 2,
+  "pollutants": {
+    "o3": {
+      "value": 86.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 86,
+      "us_subindex": 41
+    },
+    "no2": {
+      "value": 53.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 66,
+      "us_subindex": 26
+    },
+    "pm25": {
+      "value": 34.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 56,
+      "us_subindex": 98
+    },
+    "pm10": {
+      "value": 99.5,
+      "unit": "µg/m³",
+      "naqi_subindex": 99,
+      "us_subindex": 73
+    },
+    "nh3": {
+      "value": 13.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 14.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 18,
+      "us_subindex": 7
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 99,
+      "category": "Satisfactory",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 98,
+      "category": "Moderate",
+      "dominant": [
+        "pm25"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Moderate",
+      "category": "Moderate",
+      "dominant": [
+        "no2",
+        "pm25",
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 14.6,
+    "rh_pct": 85,
+    "precip_mm": 0.0,
+    "wind_ms": 1.7,
+    "wind_dir_deg": 223
+  }
+}

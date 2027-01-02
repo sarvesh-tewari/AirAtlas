@@ -1,0 +1,71 @@
+{
+  "city": "Chittorgarh",
+  "updated_utc": "2027-01-02T13:30:00Z",
+  "source": "cpcb",
+  "n_stations": 1,
+  "pollutants": {
+    "nh3": {
+      "value": 12.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 3,
+      "us_subindex": null
+    },
+    "so2": {
+      "value": 16.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 20,
+      "us_subindex": 9
+    },
+    "o3": {
+      "value": 109.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 113,
+      "us_subindex": 51
+    },
+    "no2": {
+      "value": 57.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 71,
+      "us_subindex": 28
+    },
+    "pm10": {
+      "value": 148.0,
+      "unit": "µg/m³",
+      "naqi_subindex": 132,
+      "us_subindex": 97
+    }
+  },
+  "aqi": {
+    "naqi": {
+      "index": 132,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "us": {
+      "index": 97,
+      "category": "Moderate",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    },
+    "eu": {
+      "band": "Poor",
+      "category": "Poor",
+      "dominant": [
+        "pm10"
+      ],
+      "valid": true
+    }
+  },
+  "weather": {
+    "temp_c": 18.6,
+    "rh_pct": 42,
+    "precip_mm": 0.0,
+    "wind_ms": 2.24,
+    "wind_dir_deg": 61
+  }
+}
